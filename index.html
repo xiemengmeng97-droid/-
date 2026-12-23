@@ -10,13 +10,13 @@ if (!new URLSearchParams(location.search).has('work')) {
   const cover = document.createElement('link')
   cover.rel = 'preload'
   cover.as = 'image'
-  cover.href = './media/fast/cover.webp'
+  cover.href = './media/' + (matchMedia('(max-width: 700px)').matches ? 'mobile' : 'fast') + '/cover.webp'
   cover.fetchPriority = 'high'
   document.head.append(cover)
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-pAjbbejl.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CBYjhTLp.css">
+  <script type="module" crossorigin src="./assets/index-COJSIiUd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BJwLA2ll.css">
 </head>
 <body><div id="root"></div></body>
 </html>
